@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#050814" />
+    <title>星月 · 给盘旭</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene" aria-label="星月夜空告白场景"></canvas>
+      <div id="labels" class="labels" aria-hidden="true"></div>
+
+      <div class="vignette" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <p class="eyebrow">ORBITAL LETTER</p>
+        <h1>今夜，把星月都给你</h1>
+        <p class="subtitle">超 潘 写给 盘旭</p>
+      </header>
+
+      <div class="cast" aria-label="人物">
+        <span class="chip chip-him">超 潘</span>
+        <span class="chip-sep">与</span>
+        <span class="chip chip-her">盘旭</span>
+      </div>
+
+      <p class="hint" id="hint">轻触月亮，或按下下方按钮</p>
+
+      <div class="dock">
+        <button type="button" class="cta" id="confess-btn">为你摘下星月</button>
+      </div>
+
+      <div class="letter" id="letter" hidden>
+        <div class="letter-card" role="dialog" aria-labelledby="letter-title" aria-modal="true">
+          <p class="letter-kicker">写给盘旭</p>
+          <h2 id="letter-title">我想把星星和月亮都摘给你</h2>
+          <p class="letter-body">盘旭，星星很远，月亮也很远。可若你愿意，我想把它们都摘下来，放到你手里。</p>
+          <p class="letter-sign">—— 超 潘</p>
+          <button type="button" class="cta cta-ghost" id="again-btn">再看一次星空</button>
+        </div>
+      </div>
+
+      <div class="fallback" id="fallback" hidden>
+        <p>这台设备暂时无法打开星空。请换一个支持 WebGL 的浏览器再试。</p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
